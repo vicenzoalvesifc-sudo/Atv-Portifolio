@@ -1,0 +1,166 @@
+/* == css global == */
+html {
+  font-family: "Heebo", sans-serif;
+  font-size: clamp(1rem, calc(0.5rem + 2vw), 1.625rem);
+}
+
+/* == header == */
+
+header nav ul li {
+  text-align: center;
+  padding: 7vw 0 0 0;
+}
+
+/* == banner == */
+
+section.banner {
+  text-align: center;
+  padding: 10vw 3vw 10vw 3vw;
+}
+
+section.banner h1 {
+  font-size: 2rem;
+}
+
+section.banner p a {
+  background: #ff6464;
+  color: white;
+  padding: 7px 12px 7px 12px;
+  display: inline-block;
+  border-radius: 3px;
+}
+
+section.banner p {
+  margin: 5vw 0 5vw 0;
+}
+section.rc-posts {
+  background: #edf7fa;
+  padding: 8vw 5vw 8vw 5vw;
+}
+
+section.rc-posts h2 {
+  text-align: center;
+  font-size: 1.2rem;
+  padding: 0 0 5vw 0;
+}
+section.rc-posts ul li {
+  background-color: white;
+  margin: 5vw 0 5vw 0;
+  padding: 5vw 4vw 5vw 4vw;
+  border-radius: 7px;
+}
+section.rc-posts ul li h3 {
+  font-size: 1.7rem;
+  font-weight: bold;
+}
+
+section.rc-posts ul li p {
+  padding: 4vw 0 4vw 0;
+  line-height: 1.5;
+}
+
+section.ft-works h2 {
+  text-align: center;
+  font-size: 1.2rem;
+  padding: 5vw 0 5vw 0;
+}
+
+section.ft-works ul li {
+  padding: 6vw 3vw 6vw 3vw;
+}
+
+section.ft-works ul li img {
+  width: 100%;
+  border-radius: 10px;
+}
+section.ft-works ul li h3 {
+  font-size: 1.7rem;
+  font-weight: bold;
+  padding: 5vw 0 5vw 0;
+}
+
+section.ft-works p.categorias {
+  color: rgb(194, 194, 194);
+}
+
+section.ft-works ul li p.categorias span {
+  background: #142850;
+  color: white;
+  padding: 4px 8px 4px 8px;
+  display: inline-block;
+  border-radius: 180px;
+}
+
+footer {
+  text-align: center;
+}
+
+footer nav a img {
+  padding: 6vw 4vw 6vw 4vw;
+  width: 60px;
+}
+
+footer p {
+  color: #21243d;
+  font-weight: 100;
+}
+
+/*=======================
+      página work
+ =======================*/
+
+section.feat-works h2 {
+  text-align: left;
+  font-size: 2rem;
+  width: 100%;
+  border-radius: 10px;
+  padding: 5vw 0 5vw 3vw;
+}
+
+section.feat-works h3 {
+  text-align: left;
+  font-size: 1.7rem;
+  font-weight: bold;
+  padding: 1vw 0 5vw 3vw;
+}
+
+section.feat-works ul li p {
+  text-align: left;
+  padding: 3vw 0 3vw 3vw;
+}
+
+section.feat-works p span {
+  text-align: left;
+  background: #ff7c7c;
+  color: white;
+  padding: 4px 8px 4px 8px;
+  display: inline-block;
+  border-radius: 180px;
+}
+
+section.feat-works p.categorizado {
+  font-weight: 100;
+  text-align: left;
+  padding: 0 0 0 3vw;
+}
+
+section.feat-works p.temp {
+  padding: 3vw 5vw 5vw 3vw;
+  font-weight: 200;
+}
+
+section.feat-works ul li h4 {
+  text-align: left;
+  font-size: 1.3rem;
+  font-weight: 600;
+  padding: 5vw 0 5vw 3vw;
+}
+
+section.feat-works ul li img {
+  width: 100%;
+  border-radius: 5px;
+}
+
+section.feat-works ul li {
+  padding: 6vw 3vw 6vw 3vw;
+}
